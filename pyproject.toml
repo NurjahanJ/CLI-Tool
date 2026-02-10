@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solid-cli"
+version = "1.0.0"
+description = "A SOLID CLI framework built with Clean Architecture principles"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.60.0",
+    "python-dotenv>=1.0.0",
+    "google-genai>=1.0.0",
+    "httpx>=0.23.0",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+solid-cli = "solid_cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
